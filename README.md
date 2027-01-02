@@ -1,6 +1,6 @@
 # Dunkymon
 
-An HD-2D monster-catching adventure that runs in the browser.
+An HD-2D Dunkymon-catching adventure that runs in the browser.
 
 **Play:** https://daveeijk-oss.github.io/Dunkymon/
 

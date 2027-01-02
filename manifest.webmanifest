@@ -1,7 +1,7 @@
 {
  "name": "Dunkymon",
  "short_name": "Dunkymon",
- "description": "Dunkymon: an HD-2D monster-catching adventure.",
+ "description": "Dunkymon: an HD-2D Dunkymon-catching adventure.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
